@@ -35,7 +35,7 @@ class ErrorBoundary extends React.Component {
             <p className="text-gray-600 mb-8">
               We're sorry, but an unexpected error occurred while trying to display this page.
             </p>
-            {process.env.NODE_ENV === 'development' && this.state.error && (
+            {import.meta.env.DEV && this.state.error && (
               <div className="text-left bg-gray-50 p-4 rounded-lg overflow-auto mb-8 max-h-48 text-xs text-red-600 font-mono">
                 {this.state.error.toString()}
               </div>
